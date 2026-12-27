@@ -1,6 +1,7 @@
-Sign Meet 🤟
+Sign Meet 
 
 About the Project
+
 Sign Meet is a sign language recognition project designed to help people with hearing and speech difficulties communicate more easily.
 
 Objectives
@@ -22,7 +23,9 @@ Technologies Used
 - TensorFlow
 
 Project Status
+
 Development in progress.
 
 Developer
+
 Kanusri R
